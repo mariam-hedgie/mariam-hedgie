@@ -19,17 +19,6 @@
 <br>
 
 <p align="center">
-  <a href="https://github.com/mariam-hedgie/ncct-stroke-preprocessing">
-    <img src="https://img.shields.io/badge/NCCT_Stroke_Preprocessing-EEFFA3" alt="NCCT Stroke Preprocessing badge" />
-  </a>
-</p>
-<h4 align="center">
-  NCCT preprocessing for early stroke visibility
-</h4>
-
-<br>
-
-<p align="center">
   <a href="https://github.com/mariam-hedgie/surgical-rag-scene-understanding">
     <img src="https://img.shields.io/badge/Surgical_RAG-A3FFB4" alt="Surgical RAG badge" />
   </a>
