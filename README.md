@@ -81,5 +81,5 @@
   &nbsp;|&nbsp;
   <a href="mailto:mhusai10@jh.edu">mhusai10@jh.edu</a>
   &nbsp;|&nbsp;
-  <a href="https://mariam-husain.vercel.app/">my portfolio</a>
+  <a href="https://mariam-hedgie.github.io/">my portfolio</a>
 </p>
