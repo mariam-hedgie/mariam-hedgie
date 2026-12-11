@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/SAINTSight-TwinCorrection">
-    <img src="https://img.shields.io/badge/SMARTS_Digital_Twin-84E3C8?style=for-the-badge" alt="SMARTS Digital Twin badge" />
+    <img src="badges/smarts-digital-twin.svg" alt="SMARTS Digital Twin badge" />
   </a>
   <br>
   <sub>Closed-loop drift correction for a robotic-surgery digital twin from stereo microscope 3D · ROS 2, AMBF</sub>
@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/beta-burst-precision-prediction">
-    <img src="https://img.shields.io/badge/Beta_Burst_Prediction-A8E6CF?style=for-the-badge" alt="Beta Burst Prediction badge" />
+    <img src="badges/beta-burst-prediction.svg" alt="Beta Burst Prediction badge" />
   </a>
   <br>
   <sub>How precisely real-time methods predict beta-burst phase, for better-timed closed-loop DBS in Parkinson's</sub>
@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://github.com/Johns-Hopkins-URC-Mars-Rover/AutonomousPathPlanning">
-    <img src="https://img.shields.io/badge/Rover_Autonav-DCEDC1?style=for-the-badge" alt="Rover Autonav badge" />
+    <img src="badges/rover-autonav.svg" alt="Rover Autonav badge" />
   </a>
   <br>
   <sub>Autonomous navigation for the JHU Mars rover: stereo odometry, IMU and GPS fusion, obstacle-aware planning · ROS 2, Nav2</sub>
@@ -37,7 +37,7 @@
 
 <p align="center">
   <a href="https://github.com/EtalumaSupport/LumaViewPro">
-    <img src="https://img.shields.io/badge/LumaViewPro-FFD3B6?style=for-the-badge" alt="LumaViewPro badge" />
+    <img src="badges/lumaviewpro.svg" alt="LumaViewPro badge" />
   </a>
   <br>
   <sub>Up to 16x faster tile stitching in Etaluma's open-source microscope software, merged into the 4.0 beta</sub>
@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/lumaquant-pro-public">
-    <img src="https://img.shields.io/badge/LumaQuant_Pro-FFAAA5?style=for-the-badge" alt="LumaQuant Pro badge" />
+    <img src="badges/lumaquant-pro.svg" alt="LumaQuant Pro badge" />
   </a>
   <br>
   <sub>AI microscopy app that restores, segments and measures cells into a report · napari, U-Net, Noise2Void</sub>
@@ -53,7 +53,7 @@
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/neural-phase-transfer-analysis">
-    <img src="https://img.shields.io/badge/Phase--Dependent_Stimulation-FF8B94?style=for-the-badge" alt="Phase-Dependent Stimulation badge" />
+    <img src="badges/phase-dependent-stimulation.svg" alt="Phase-Dependent Stimulation badge" />
   </a>
   <br>
   <sub>Training brain-rhythm phase predictors on other patients' ECoG for closed-loop Parkinson's stimulation · 2nd author, under review</sub>
@@ -61,7 +61,7 @@
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/RadJEPA">
-    <img src="https://img.shields.io/badge/RadJEPA-FF7480?style=for-the-badge" alt="RadJEPA badge" />
+    <img src="badges/radjepa.svg" alt="RadJEPA badge" />
   </a>
   <br>
   <sub>Self-supervised chest X-ray encoder that matches models 13x larger · 2nd author, EMNLP 2026</sub>
