@@ -2,8 +2,6 @@
 
 I study biomedical engineering and computer science at Johns Hopkins, with a minor in robotics. I build computer vision and machine learning for surgical robotics and closed-loop neurostimulation.
 
-<img src="assets/stripe.svg" width="270" alt="">
-
 #### Currently building
 
 <img src="assets/heart-84e3c8.svg" width="13" height="13" alt=""> [**SMARTS digital twin**](https://github.com/mariam-hedgie/SAINTSight-TwinCorrection): closed-loop drift correction for a robotic-surgery digital twin, using 3D from a stereo surgical microscope. ROS 2, AMBF.
@@ -21,7 +19,5 @@ I study biomedical engineering and computer science at Johns Hopkins, with a min
 <img src="assets/heart-ff8b94.svg" width="13" height="13" alt=""> [**LumaViewPro**](https://github.com/EtalumaSupport/LumaViewPro): up to 16x faster tile stitching in Etaluma's open-source microscope software, merged into the 4.0 beta.
 
 <img src="assets/heart-ff7480.svg" width="13" height="13" alt=""> [**LumaQuant Pro**](https://github.com/mariam-hedgie/lumaquant-pro-public): AI microscopy app that restores, segments and measures cells into a report. napari, U-Net, Noise2Void.
-
-<img src="assets/stripe.svg" width="270" alt="">
 
 [Website](https://mariam-hedgie.github.io/) · [LinkedIn](https://www.linkedin.com/in/mariam-husain-jhu/) · [Email](mailto:mhusai10@jh.edu)
