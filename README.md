@@ -8,28 +8,39 @@
 <h2 align="center">🚧 currently building 🚧</h2>
 
 <p align="center">
-  <a href="https://github.com/mariam-hedgie/lumaquant-pro">
-    <img src="https://img.shields.io/badge/LumaQuant_Pro-FFE2A3" alt="LumaQuant Pro badge" />
+  <a href="https://github.com/mariam-hedgie/SAINTSight-TwinCorrection">
+    <img src="https://img.shields.io/badge/SMARTS_Lab_Digital_Twin-A3FFB4" alt="SMARTS Lab Digital Twin badge" />
   </a>
 </p>
 <h4 align="center">
-  AI microscopy analysis platform · restoration, segmentation, quantification
+  Surgical digital twin drift correction · stereo microscope point clouds · ROS 2 + AMBF
 </h4>
 
 <br>
 
 <p align="center">
-  <a href="https://github.com/mariam-hedgie/surgical-rag-scene-understanding">
-    <img src="https://img.shields.io/badge/Surgical_RAG-A3FFB4" alt="Surgical RAG badge" />
+  <a href="https://github.com/mariam-hedgie/beta-burst-phase-targeting">
+    <img src="https://img.shields.io/badge/Beta_Burst_Phase_Targeting-A3C0FF" alt="Beta Burst Phase Targeting badge" />
   </a>
 </p>
 <h4 align="center">
-  RAG-grounded VLM for surgical video · submitting to MICCAI 2026
+  Public research overview · phase-targeting precision during cortical beta bursts
 </h4>
 
 <br>
 
-<h2 align="center">🎉 built 🎉</h2>
+<p align="center">
+  <a href="https://github.com/Johns-Hopkins-URC-Mars-Rover/AutonomousPathPlanning">
+    <img src="https://img.shields.io/badge/Mars_Rover_Autonomous_Navigation-FFE2A3" alt="Mars Rover Autonomous Navigation badge" />
+  </a>
+</p>
+<h4 align="center">
+  Autonomous navigation for the JHU Mars Rover (URC) · tested in sim under sensor noise, delay and dropout
+</h4>
+
+<br>
+
+<h2 align="center">🎉 completed 🎉</h2>
 
 <p align="center">
   <a href="https://github.com/EtalumaSupport/LumaViewPro">
@@ -37,40 +48,40 @@
   </a>
 </p>
 <h4 align="center">
-  Open-source microscope control software (Etaluma) · 7.7x-16.2x stitching speedup
+  Open-source microscope control software (Etaluma) · up to 16x faster stitching, merged into the 4.0 beta
 </h4>
 
 <br>
 
 <p align="center">
-  <a href="https://github.com/mariam-hedgie/RadJEPA">
-    <img src="https://img.shields.io/badge/RadJEPA-A3EEFF" alt="RadJEPA badge">
+  <a href="https://github.com/mariam-hedgie/lumaquant-pro-public">
+    <img src="https://img.shields.io/badge/LumaQuant_Pro-FFD1A3" alt="LumaQuant Pro badge" />
   </a>
 </p>
 <h4 align="center">
-  Self-supervised radiology encoder · matches models 13x larger · 2nd author, preprint
+  AI microscopy analysis platform (Etaluma) · restoration, segmentation, quantification · public overview
 </h4>
 
 <br>
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/neural-phase-transfer-analysis">
-    <img src="https://img.shields.io/badge/Neural_Phase_Transfer_Analysis-A3C0FF" alt="Neural Phase Transfer Analysis badge" />
+    <img src="https://img.shields.io/badge/Phase--Dependent_Stimulation-C9A3FF" alt="Phase-Dependent Stimulation badge" />
   </a>
 </p>
 <h4 align="center">
-  Similarity analysis for closed-loop neurostimulation transfer
+  Closed-loop stimulation for Parkinson's · cross-patient model transfer · 2nd author, under review at Neuromodulation
 </h4>
 
 <br>
 
 <p align="center">
-  <a href="https://github.com/mariam-hedgie/eyedentify-ai">
-    <img src="https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F_Eyedentify--AI-E2A3FF" alt="Eyedentify-AI badge" />
+  <a href="https://github.com/mariam-hedgie/RadJEPA">
+    <img src="https://img.shields.io/badge/RadJEPA-A3EEFF" alt="RadJEPA badge" />
   </a>
 </p>
 <h4 align="center">
-  Eye condition detection · PyTorch + Grad-CAM · full-stack Flask app
+  Self-supervised chest X-ray encoder · matches models 13x larger · 2nd author, EMNLP 2026
 </h4>
 
 <br>
