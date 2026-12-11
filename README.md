@@ -5,71 +5,71 @@
 
 <br>
 
-<h2 align="center">🚧 currently building 🚧</h2>
+<h2 align="center">currently building</h2>
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/SAINTSight-TwinCorrection">
-    <img src="https://img.shields.io/badge/%F0%9F%A6%BE_SMARTS_Digital_Twin-FFC8DD?style=for-the-badge" alt="SMARTS Digital Twin badge" />
+    <img src="https://img.shields.io/badge/SMARTS_Digital_Twin-84E3C8?style=for-the-badge" alt="SMARTS Digital Twin badge" />
   </a>
   <br>
-  <sub>surgical digital twin · stereo 3D · ROS 2</sub>
+  <sub>Closed-loop drift correction for a robotic-surgery digital twin from stereo microscope 3D · ROS 2, AMBF</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/beta-burst-precision-prediction">
-    <img src="https://img.shields.io/badge/%F0%9F%A7%A0_Beta_Burst_Prediction-CDB4DB?style=for-the-badge" alt="Beta Burst Prediction badge" />
+    <img src="https://img.shields.io/badge/Beta_Burst_Prediction-A8E6CF?style=for-the-badge" alt="Beta Burst Prediction badge" />
   </a>
   <br>
-  <sub>beta-burst phase · closed-loop DBS</sub>
+  <sub>How precisely real-time methods predict beta-burst phase, for better-timed closed-loop DBS in Parkinson's</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/Johns-Hopkins-URC-Mars-Rover/AutonomousPathPlanning">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80_Rover_Autonav-BDE0FE?style=for-the-badge" alt="Rover Autonav badge" />
+    <img src="https://img.shields.io/badge/Rover_Autonav-DCEDC1?style=for-the-badge" alt="Rover Autonav badge" />
   </a>
   <br>
-  <sub>Mars rover · autonomous navigation</sub>
+  <sub>Autonomous navigation for the JHU Mars rover: stereo odometry, IMU and GPS fusion, obstacle-aware planning · ROS 2, Nav2</sub>
 </p>
 
 <br>
 
-<h2 align="center">🎉 completed 🎉</h2>
+<h2 align="center">completed</h2>
 
 <p align="center">
   <a href="https://github.com/EtalumaSupport/LumaViewPro">
-    <img src="https://img.shields.io/badge/%F0%9F%94%AC_LumaViewPro-FFAFCC?style=for-the-badge" alt="LumaViewPro badge" />
+    <img src="https://img.shields.io/badge/LumaViewPro-FFD3B6?style=for-the-badge" alt="LumaViewPro badge" />
   </a>
   <br>
-  <sub>microscope stitching · up to 16x faster</sub>
+  <sub>Up to 16x faster tile stitching in Etaluma's open-source microscope software, merged into the 4.0 beta</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/lumaquant-pro-public">
-    <img src="https://img.shields.io/badge/%F0%9F%A7%AB_LumaQuant_Pro-FDFFB6?style=for-the-badge" alt="LumaQuant Pro badge" />
+    <img src="https://img.shields.io/badge/LumaQuant_Pro-FFAAA5?style=for-the-badge" alt="LumaQuant Pro badge" />
   </a>
   <br>
-  <sub>AI microscopy · segmentation · overview</sub>
+  <sub>AI microscopy app that restores, segments and measures cells into a report · napari, U-Net, Noise2Void</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/neural-phase-transfer-analysis">
-    <img src="https://img.shields.io/badge/%E2%9A%A1_Phase--Dependent_Stimulation-CAFFBF?style=for-the-badge" alt="Phase-Dependent Stimulation badge" />
+    <img src="https://img.shields.io/badge/Phase--Dependent_Stimulation-FF8B94?style=for-the-badge" alt="Phase-Dependent Stimulation badge" />
   </a>
   <br>
-  <sub>Parkinson's · 2nd author, under review</sub>
+  <sub>Training brain-rhythm phase predictors on other patients' ECoG for closed-loop Parkinson's stimulation · 2nd author, under review</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/RadJEPA">
-    <img src="https://img.shields.io/badge/%F0%9F%A9%BB_RadJEPA-A2D2FF?style=for-the-badge" alt="RadJEPA badge" />
+    <img src="https://img.shields.io/badge/RadJEPA-FF7480?style=for-the-badge" alt="RadJEPA badge" />
   </a>
   <br>
-  <sub>X-ray encoder · 2nd author, EMNLP 2026</sub>
+  <sub>Self-supervised chest X-ray encoder that matches models 13x larger · 2nd author, EMNLP 2026</sub>
 </p>
 
 <br>
 
-<h2 align="center">🔗 let's connect</h2>
+<h2 align="center">let's connect</h2>
 <p align="center">
   <a href="https://www.linkedin.com/in/mariam-husain-jhu/">linkedin</a>
   &nbsp;|&nbsp;
