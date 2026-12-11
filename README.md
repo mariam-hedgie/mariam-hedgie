@@ -9,34 +9,27 @@
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/SAINTSight-TwinCorrection">
-    <img src="https://img.shields.io/badge/SMARTS_Lab_Digital_Twin-A3FFB4" alt="SMARTS Lab Digital Twin badge" />
+    <img src="https://img.shields.io/badge/%F0%9F%A6%BE_SMARTS_Digital_Twin-FFC8DD?style=for-the-badge" alt="SMARTS Digital Twin badge" />
   </a>
+  <br>
+  <sub>surgical digital twin · stereo 3D · ROS 2</sub>
 </p>
-<h4 align="center">
-  Surgical digital twin drift correction · stereo microscope point clouds · ROS 2 + AMBF
-</h4>
-
-<br>
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/beta-burst-precision-prediction">
-    <img src="https://img.shields.io/badge/Beta_Burst_Precision_Prediction-A3C0FF" alt="Beta Burst Precision Prediction badge" />
+    <img src="https://img.shields.io/badge/%F0%9F%A7%A0_Beta_Burst_Prediction-CDB4DB?style=for-the-badge" alt="Beta Burst Prediction badge" />
   </a>
+  <br>
+  <sub>beta-burst phase · closed-loop DBS</sub>
 </p>
-<h4 align="center">
-  How precisely real-time methods predict and target beta-burst phase in motor cortex and STN · toward better-timed closed-loop DBS
-</h4>
-
-<br>
 
 <p align="center">
   <a href="https://github.com/Johns-Hopkins-URC-Mars-Rover/AutonomousPathPlanning">
-    <img src="https://img.shields.io/badge/Mars_Rover_Autonomous_Navigation-FFE2A3" alt="Mars Rover Autonomous Navigation badge" />
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80_Rover_Autonav-BDE0FE?style=for-the-badge" alt="Rover Autonav badge" />
   </a>
+  <br>
+  <sub>Mars rover · autonomous navigation</sub>
 </p>
-<h4 align="center">
-  Autonomous navigation for the JHU Mars Rover (URC) · tested in sim under sensor noise, delay and dropout
-</h4>
 
 <br>
 
@@ -44,45 +37,35 @@
 
 <p align="center">
   <a href="https://github.com/EtalumaSupport/LumaViewPro">
-    <img src="https://img.shields.io/badge/LumaViewPro-FFA3EE" alt="LumaViewPro badge" />
+    <img src="https://img.shields.io/badge/%F0%9F%94%AC_LumaViewPro-FFAFCC?style=for-the-badge" alt="LumaViewPro badge" />
   </a>
+  <br>
+  <sub>microscope stitching · up to 16x faster</sub>
 </p>
-<h4 align="center">
-  Open-source microscope control software (Etaluma) · up to 16x faster stitching, merged into the 4.0 beta
-</h4>
-
-<br>
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/lumaquant-pro-public">
-    <img src="https://img.shields.io/badge/LumaQuant_Pro-FFD1A3" alt="LumaQuant Pro badge" />
+    <img src="https://img.shields.io/badge/%F0%9F%A7%AB_LumaQuant_Pro-FDFFB6?style=for-the-badge" alt="LumaQuant Pro badge" />
   </a>
+  <br>
+  <sub>AI microscopy · segmentation · overview</sub>
 </p>
-<h4 align="center">
-  AI microscopy analysis platform (Etaluma) · restoration, segmentation, quantification · public overview
-</h4>
-
-<br>
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/neural-phase-transfer-analysis">
-    <img src="https://img.shields.io/badge/Phase--Dependent_Stimulation-C9A3FF" alt="Phase-Dependent Stimulation badge" />
+    <img src="https://img.shields.io/badge/%E2%9A%A1_Phase--Dependent_Stimulation-CAFFBF?style=for-the-badge" alt="Phase-Dependent Stimulation badge" />
   </a>
+  <br>
+  <sub>Parkinson's · 2nd author, under review</sub>
 </p>
-<h4 align="center">
-  Closed-loop stimulation for Parkinson's · cross-patient model transfer · 2nd author, under review at Neuromodulation
-</h4>
-
-<br>
 
 <p align="center">
   <a href="https://github.com/mariam-hedgie/RadJEPA">
-    <img src="https://img.shields.io/badge/RadJEPA-A3EEFF" alt="RadJEPA badge" />
+    <img src="https://img.shields.io/badge/%F0%9F%A9%BB_RadJEPA-A2D2FF?style=for-the-badge" alt="RadJEPA badge" />
   </a>
+  <br>
+  <sub>X-ray encoder · 2nd author, EMNLP 2026</sub>
 </p>
-<h4 align="center">
-  Self-supervised chest X-ray encoder · matches models 13x larger · 2nd author, EMNLP 2026
-</h4>
 
 <br>
 
