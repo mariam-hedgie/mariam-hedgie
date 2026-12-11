@@ -1,79 +1,18 @@
-<h1 align="center">hi, i'm mariam 👋</h1>
-<h4 align="center">🎓 biomedical engineering + cs @ <strong>johns hopkins</strong></h4>
-<h4 align="center">💻 machine learning · computer vision · neurotech · diagnostics · robotics</h4>
-<h4 align="center">🦔 curious about ai and human-machine interfaces</h4>
+### Hi, I'm Mariam
 
-<br>
+I study biomedical engineering and computer science at Johns Hopkins, with a minor in robotics. I build computer vision and machine learning for surgical robotics and closed-loop neurostimulation.
 
-<h2 align="center">currently building</h2>
+#### Currently building
 
-<p align="center">
-  <a href="https://github.com/mariam-hedgie/SAINTSight-TwinCorrection">
-    <img src="badges/smarts-digital-twin.svg" alt="SMARTS Digital Twin badge" />
-  </a>
-  <br>
-  <sub>Closed-loop drift correction for a robotic-surgery digital twin from stereo microscope 3D · ROS 2, AMBF</sub>
-</p>
+- [**SMARTS digital twin**](https://github.com/mariam-hedgie/SAINTSight-TwinCorrection): closed-loop drift correction for a robotic-surgery digital twin, using 3D from a stereo surgical microscope. ROS 2, AMBF.
+- [**Beta burst prediction**](https://github.com/mariam-hedgie/beta-burst-precision-prediction): how precisely real-time methods predict beta-burst phase, for better-timed closed-loop DBS in Parkinson's.
+- [**Rover autonomous navigation**](https://github.com/Johns-Hopkins-URC-Mars-Rover/AutonomousPathPlanning): autonomous navigation for the JHU Mars rover, with stereo odometry, IMU and GPS fusion, and obstacle-aware planning. ROS 2, Nav2.
 
-<p align="center">
-  <a href="https://github.com/mariam-hedgie/beta-burst-precision-prediction">
-    <img src="badges/beta-burst-prediction.svg" alt="Beta Burst Prediction badge" />
-  </a>
-  <br>
-  <sub>How precisely real-time methods predict beta-burst phase, for better-timed closed-loop DBS in Parkinson's</sub>
-</p>
+#### Selected work
 
-<p align="center">
-  <a href="https://github.com/Johns-Hopkins-URC-Mars-Rover/AutonomousPathPlanning">
-    <img src="badges/rover-autonav.svg" alt="Rover Autonav badge" />
-  </a>
-  <br>
-  <sub>Autonomous navigation for the JHU Mars rover: stereo odometry, IMU and GPS fusion, obstacle-aware planning · ROS 2, Nav2</sub>
-</p>
+- [**RadJEPA**](https://github.com/mariam-hedgie/RadJEPA): self-supervised chest X-ray encoder that matches models 13x larger. 2nd author, EMNLP 2026.
+- [**Phase-dependent stimulation**](https://github.com/mariam-hedgie/neural-phase-transfer-analysis): training brain-rhythm phase predictors on other patients' ECoG for closed-loop Parkinson's stimulation. 2nd author, under review.
+- [**LumaViewPro**](https://github.com/EtalumaSupport/LumaViewPro): up to 16x faster tile stitching in Etaluma's open-source microscope software, merged into the 4.0 beta.
+- [**LumaQuant Pro**](https://github.com/mariam-hedgie/lumaquant-pro-public): AI microscopy app that restores, segments and measures cells into a report. napari, U-Net, Noise2Void.
 
-<br>
-
-<h2 align="center">completed</h2>
-
-<p align="center">
-  <a href="https://github.com/EtalumaSupport/LumaViewPro">
-    <img src="badges/lumaviewpro.svg" alt="LumaViewPro badge" />
-  </a>
-  <br>
-  <sub>Up to 16x faster tile stitching in Etaluma's open-source microscope software, merged into the 4.0 beta</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mariam-hedgie/lumaquant-pro-public">
-    <img src="badges/lumaquant-pro.svg" alt="LumaQuant Pro badge" />
-  </a>
-  <br>
-  <sub>AI microscopy app that restores, segments and measures cells into a report · napari, U-Net, Noise2Void</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mariam-hedgie/neural-phase-transfer-analysis">
-    <img src="badges/phase-dependent-stimulation.svg" alt="Phase-Dependent Stimulation badge" />
-  </a>
-  <br>
-  <sub>Training brain-rhythm phase predictors on other patients' ECoG for closed-loop Parkinson's stimulation · 2nd author, under review</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mariam-hedgie/RadJEPA">
-    <img src="badges/radjepa.svg" alt="RadJEPA badge" />
-  </a>
-  <br>
-  <sub>Self-supervised chest X-ray encoder that matches models 13x larger · 2nd author, EMNLP 2026</sub>
-</p>
-
-<br>
-
-<h2 align="center">let's connect</h2>
-<p align="center">
-  <a href="https://www.linkedin.com/in/mariam-husain-jhu/">linkedin</a>
-  &nbsp;|&nbsp;
-  <a href="mailto:mhusai10@jh.edu">mhusai10@jh.edu</a>
-  &nbsp;|&nbsp;
-  <a href="https://mariam-hedgie.github.io/">my portfolio</a>
-</p>
+[Website](https://mariam-hedgie.github.io/) · [LinkedIn](https://www.linkedin.com/in/mariam-husain-jhu/) · [Email](mailto:mhusai10@jh.edu)
