@@ -19,12 +19,12 @@
 <br>
 
 <p align="center">
-  <a href="https://github.com/mariam-hedgie/beta-burst-phase-targeting">
-    <img src="https://img.shields.io/badge/Beta_Burst_Phase_Targeting-A3C0FF" alt="Beta Burst Phase Targeting badge" />
+  <a href="https://github.com/mariam-hedgie/beta-burst-precision-prediction">
+    <img src="https://img.shields.io/badge/Beta_Burst_Precision_Prediction-A3C0FF" alt="Beta Burst Precision Prediction badge" />
   </a>
 </p>
 <h4 align="center">
-  Public research overview · phase-targeting precision during cortical beta bursts
+  How precisely real-time methods predict and target beta-burst phase in motor cortex and STN · toward better-timed closed-loop DBS
 </h4>
 
 <br>
